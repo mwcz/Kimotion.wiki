@@ -3,3 +3,5 @@
 [Reza](http://www.syedrezaali.com/output/)
 
 [http://www.gmunk.com/](http://www.gmunk.com/)
+
+[particle jet](http://threejs.org/examples/#webgl_gpu_particle_system)
